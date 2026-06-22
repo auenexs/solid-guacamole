@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  @apply font-sans;
+  margin: 0;
+  min-height: 100dvh;
+}
+
+/* Honour iOS safe areas when installed as a PWA */
+.safe-bottom {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+.safe-top {
+  padding-top: max(0.75rem, env(safe-area-inset-top));
+}
+
+/* Subtle, nature-friendly scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(61, 129, 89, 0.4) transparent;
+}

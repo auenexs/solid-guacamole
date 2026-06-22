@@ -1,0 +1,65 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        leaf: {
+          50: '#f1f7f1',
+          100: '#ddeee0',
+          200: '#bcdcc2',
+          300: '#8fc19c',
+          400: '#5ea073',
+          500: '#3d8159',
+          600: '#2f6647',
+          700: '#27523b',
+          800: '#214231',
+          900: '#1c372a',
+        },
+        bark: {
+          50: '#f7f4f0',
+          100: '#e9e1d6',
+          200: '#d6c6b3',
+          300: '#bda488',
+          400: '#a3856a',
+          500: '#8a6c52',
+          600: '#6f5642',
+          700: '#5a4636',
+          800: '#4a3a2e',
+          900: '#3e3128',
+        },
+        terra: {
+          50: '#fcf4ef',
+          100: '#f8e3d6',
+          200: '#f0c4ac',
+          300: '#e69f7a',
+          400: '#db7c4f',
+          500: '#cf5f34',
+          600: '#b94a28',
+          700: '#9a3a23',
+          800: '#7d3122',
+          900: '#672b1f',
+        },
+        cream: '#f5f3ea',
+      },
+      fontFamily: {
+        serif: ['Georgia', 'Cambria', 'ui-serif', 'serif'],
+        sans: [
+          'ui-sans-serif',
+          'system-ui',
+          '-apple-system',
+          'Segoe UI',
+          'Roboto',
+          'Helvetica',
+          'Arial',
+          'sans-serif',
+        ],
+      },
+      boxShadow: {
+        soft: '0 2px 12px -2px rgba(31, 55, 42, 0.12)',
+      },
+    },
+  },
+  plugins: [],
+}
